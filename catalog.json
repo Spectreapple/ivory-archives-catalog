@@ -118,8 +118,8 @@
       "tagline": "Your floor plan in 3D. Furnish, paint and rearrange.",
       "description": "Drop in a picture of a floor plan and Ivory Decor finds the walls for you. Type the size of the house (or click a wall you know) and everything is to scale. Add room floors in wood, tiles or carpet, then drag in sofas, beds, kitchens and more. Doors and windows snap into walls, small things stack on tables, and everything can be recoloured, resized and moved in a 3D view with soft light and shadows, or in a clean 2D plan.",
       "accent": "#c9f7d8",
-      "cover": "art/ivory-decor.png?v=mx2gj20j",
-      "icon": "art/ivory-decor-icon.png?v=mx2gj39h",
+      "cover": "art/ivory-decor.png?v=mx2gjfgk",
+      "icon": "art/ivory-decor-icon.png?v=mx2gjgn5",
       "tags": [
         "App",
         "Home",
@@ -139,11 +139,18 @@
           "size": 670190,
           "package": "inc.ivory.decor",
           "versionCode": 1
+        },
+        "win32": {
+          "url": "https://github.com/Spectreapple/ivory-archives-catalog/releases/download/ivory-decor-v1.0.0/ivory-decor-1.0.0-win64.zip",
+          "sha256": "7dfe6d5d3d71721c6f6ea7eeb717199ee7081210fdfb1d6ae98b331d0e3d7add",
+          "size": 118220204,
+          "executable": "Ivory Decor.exe",
+          "manifest": "manifests/ivory-decor-1.0.0.json"
         }
       }
     }
   ],
-  "updated": "2026-11-29T23:15:26.831Z",
+  "updated": "2026-11-29T23:15:49.683Z",
   "launcher": {
     "android": {
       "version": "0.1.5",
