@@ -118,25 +118,25 @@
       "tagline": "Your floor plan in 3D. Furnish, paint and rearrange.",
       "description": "Drop in a picture of a floor plan and Ivory Decor finds the walls for you. Type the size of the house (or click a wall you know) and everything is to scale. Add room floors in wood, tiles or carpet, then drag in sofas, beds, kitchens and more. Doors and windows snap into walls, small things stack on tables, and everything can be recoloured, resized and moved in a 3D view with soft light and shadows, or in a clean 2D plan.",
       "accent": "#c9f7d8",
-      "cover": "art/ivory-decor.png?v=mx2hd2uk",
-      "icon": "art/ivory-decor-icon.png?v=mx2hd4dj",
+      "cover": "art/ivory-decor.png?v=mx3lzh0g",
+      "icon": "art/ivory-decor-icon.png?v=mx3lzi7m",
       "tags": [
         "App",
         "Home",
         "Design"
       ],
-      "version": "1.0.1",
-      "releaseDate": "2026-11-29",
+      "version": "1.0.2",
+      "releaseDate": "2026-11-30",
       "changelog": [
-        "Version 1.0.1"
+        "Added floors"
       ],
       "builds": {
         "android": {
-          "url": "https://github.com/Spectreapple/ivory-archives-catalog/releases/download/ivory-decor-v1.0.1/ivory-decor-1.0.1-android.apk",
-          "sha256": "82a456a2e329c3d79c401a7b0fd7c5849ca60bfdfafcb6babf618f324196e14a",
-          "size": 673070,
+          "url": "https://github.com/Spectreapple/ivory-archives-catalog/releases/download/ivory-decor-v1.0.2/ivory-decor-1.0.2-android.apk",
+          "sha256": "0141074ca7505ce8e2f21cdce3409d7152629887d349ef6d2e04256d4eba5b61",
+          "size": 5150290,
           "package": "inc.ivory.decor",
-          "versionCode": 2
+          "versionCode": 3
         },
         "win32": {
           "url": "https://github.com/Spectreapple/ivory-archives-catalog/releases/download/ivory-decor-v1.0.0/ivory-decor-1.0.0-win64.zip",
@@ -148,7 +148,7 @@
       }
     }
   ],
-  "updated": "2026-11-29T23:38:47.566Z",
+  "updated": "2026-11-30T18:35:57.237Z",
   "launcher": {
     "android": {
       "version": "0.1.5",
