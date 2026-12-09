@@ -66,20 +66,22 @@
         "App",
         "Launcher"
       ],
-      "version": "1.1.10",
-      "releaseDate": "2026-11-26",
+      "version": "1.1.11",
+      "releaseDate": "2026-12-09",
       "changelog": [
         "Wallpaper works with every theme, without the dark tint",
         "Workbench: search, a sort that stays, groups show every app",
-        "Smoother opening of the apps"
+        "Smoother opening of the apps",
+        "Fixed a crash when opening Settings",
+        "The system wallpaper no longer shows through when the wallpaper is off"
       ],
       "builds": {
         "android": {
-          "url": "https://github.com/Spectreapple/ivory-archives-catalog/releases/download/ivory-launcher-v1.1.10/ivory-launcher-1.1.10-android.apk",
-          "sha256": "6e9a9c9b7d4954384e412738f14d5706e0aa3f6ce2e5f7409a75d30e2e73e470",
-          "size": 153099,
+          "url": "https://github.com/Spectreapple/ivory-archives-catalog/releases/download/ivory-launcher-v1.1.11/ivory-launcher-1.1.11-android.apk",
+          "sha256": "1031c34d3e826c14221cfb509d6214c2cabdbf41ad0683ff49ec647975554d4f",
+          "size": 153151,
           "package": "inc.ivory.launcher",
-          "versionCode": 12
+          "versionCode": 13
         }
       },
       "description": "Your apps in a smooth A-Z grid or a clean list, a big clock in the font you like, and a bar for search, agenda, notes and music. Hold an empty spot to customize the theme, accent, clock and layout with a live preview. Or try the Workbench: your apps as keys on a desk mat that sorts itself and sends apps you never open to the Bin. Light on battery: nothing on the home screen animates while you are not touching it."
@@ -148,7 +150,7 @@
       }
     }
   ],
-  "updated": "2026-11-30T18:35:57.237Z",
+  "updated": "2026-12-09T11:44:33.631Z",
   "launcher": {
     "android": {
       "version": "0.1.5",
