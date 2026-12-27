@@ -2,24 +2,6 @@
   "schema": 1,
   "games": [
     {
-      "id": "stickfight-rumble",
-      "name": "Stickfight Rumble",
-      "version": "1.9",
-      "releaseDate": "2026-11-16",
-      "changelog": [
-        "Version 1.9"
-      ],
-      "builds": {
-        "win32": {
-          "url": "https://github.com/Spectreapple/ivory-archives-catalog/releases/download/stickfight-rumble-v1.9/stickfight-rumble-1.9-win64.zip",
-          "sha256": "ecd273e3473c02a8f4e48927f689411bb928dddae414ebf3357661017433d70d",
-          "size": 82309327,
-          "executable": "Stickfight Rumble.exe",
-          "manifest": "manifests/stickfight-rumble-1.9.json"
-        }
-      }
-    },
-    {
       "id": "notfungolf-pe",
       "name": "Not Fun Golf: Pocket Edition",
       "version": "1.0.1",
@@ -150,7 +132,7 @@
       }
     }
   ],
-  "updated": "2026-12-09T11:44:33.631Z",
+  "updated": "2026-12-27T13:46:48.393Z",
   "launcher": {
     "android": {
       "version": "0.1.5",
