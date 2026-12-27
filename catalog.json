@@ -130,9 +130,32 @@
           "manifest": "manifests/ivory-decor-1.0.0.json"
         }
       }
+    },
+    {
+      "id": "spellbound-and-broke",
+      "name": "Spellbound and Broke",
+      "tagline": "A wizard innkeeping game",
+      "tags": [
+        "Simulation",
+        "Fantasy"
+      ],
+      "version": "0.1.0",
+      "releaseDate": "2026-12-27",
+      "changelog": [
+        "First release"
+      ],
+      "builds": {
+        "win32": {
+          "url": "https://github.com/Spectreapple/ivory-archives-catalog/releases/download/spellbound-and-broke-v0.1.0/spellbound-and-broke-0.1.0-win64.zip",
+          "sha256": "086636f43f6467a3da23b9ace1a6970f24ecba17a61a02110a2a20c1ecf12dae",
+          "size": 107502323,
+          "executable": "Spellbound and broke.exe",
+          "manifest": "manifests/spellbound-and-broke-0.1.0.json"
+        }
+      }
     }
   ],
-  "updated": "2026-12-27T13:46:48.393Z",
+  "updated": "2026-12-27T13:57:23.778Z",
   "launcher": {
     "android": {
       "version": "0.1.5",
