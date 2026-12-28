@@ -130,32 +130,9 @@
           "manifest": "manifests/ivory-decor-1.0.0.json"
         }
       }
-    },
-    {
-      "id": "spellbound-and-broke",
-      "name": "Spellbound and Broke",
-      "tagline": "A wizard innkeeping game",
-      "tags": [
-        "Simulation",
-        "Fantasy"
-      ],
-      "version": "0.1.1",
-      "releaseDate": "2026-12-27",
-      "changelog": [
-        "What you changed"
-      ],
-      "builds": {
-        "win32": {
-          "url": "https://github.com/Spectreapple/ivory-archives-catalog/releases/download/spellbound-and-broke-v0.1.1/spellbound-and-broke-0.1.1-win64.zip",
-          "sha256": "a468f0bb5ee574ddce3710211d371c87f036fe71c547c8247087da8893199bd7",
-          "size": 137282376,
-          "executable": "Spellbound and broke.exe",
-          "manifest": "manifests/spellbound-and-broke-0.1.1.json"
-        }
-      }
     }
   ],
-  "updated": "2026-12-27T19:10:24.960Z",
+  "updated": "2026-12-28T19:15:12.658Z",
   "launcher": {
     "android": {
       "version": "0.1.7",
@@ -164,5 +141,22 @@
       "sha256": "b651e2f7490b01d6dc16f9db8c87ca8c4c4dbfd2a1366ff9d5f4a65c2a2a010f",
       "size": 3256253
     }
-  }
+  },
+  "playtests": [
+    {
+      "id": "pt-08fe896eebf226a9",
+      "salt": "fH62pXAliTl/L6NUjI1/pQ==",
+      "platforms": [
+        "win32"
+      ],
+      "teaser": {
+        "name": "Spellbound and Broke",
+        "tagline": "A wizard innkeeping game",
+        "icon": "art/pt-5af3081d99cf6704-icon.png?v=my7npnyi",
+        "cover": "art/pt-5af3081d99cf6704.jpg?v=my7npm61"
+      },
+      "iv": "dwayqiwBpaclhZVu",
+      "data": "5i+JyjF4hCVMX8ZJ7DJfL0xa3+h4kcSuyirSI1996dmzCBwYwzKd1B3NMi33I36xnmlUjlokOIjNf9BrDlVMgvp54CdJGxgGhMh4Ne22aakWP09rKF0arCdRVj7PJmaK72IrMmVDzDxfYMwthi7GX169opntBLy+1g123YvtY5/Qoa26oKXe/BeiTtHAp7yxK/FEXF06ksdB89h6CnGdbdI2sP+Ro6rDTH2XJ603Zapjkp3MFKxs6u9swmuWUB2wXJll+YSMaJJHbuIMys8/IUAVqxzFuqXt4PJBq/B0qey9qM5pMXqBHLyGxCdukBLe3Ml2VaO/q+qsZwCLKePeMq6iDu5AR3bDv7cm9pDLNtUZyNEIqBQuQZ28fNmHPwjQP6h2bED16vXjutBofHgKUqJ1ZRupd3bS9oulrAUoKm8pkQlKD4yw007HPeJxWvurygf5DkZ4lqyctswH86WLNBqm0AvwZlxBxT+x6byjKFvD0wRL5U9lS7NvON8dMCeyaECxMOWPXV34nCe14QDR5Qow/YRdiPDQPuvAKsRl0SwCZhv60FVfTMyXUvyQiTFEDIZzMyWCobYPganHio4DHLRj5ggdwrScCr4m5KgRcEDpI78cTV+ch5rGr7876jaY4lY1pQsiCh1dTr5T9f3CMdArc9cAWiDUDNDgPQZYdhXXbCtwN+QpM6LvC5gVBOMXuKbh3aofy6ivxJyRxTBeI6j4yVVsWNgwOuT140I6qOcgrjkcBHlsBiSf9DayD7Wy5pckSH1KDsrg1rw91J7rsZ/KQDnlkObm1RmyCV3Tb+EPqp+Jyk1up+1kNoexey1NdbsE9u12TVy+IqcuGsvtcVmNeqal94lJl7zv3gOhpYjceIpC/b6qAfSykHzyLNfQQvJn2teugsMlN32+J70="
+    }
+  ]
 }
