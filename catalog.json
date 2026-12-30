@@ -160,7 +160,7 @@
       }
     }
   ],
-  "updated": "2026-12-29T23:18:36.648Z",
+  "updated": "2026-12-30T16:31:33.365Z",
   "launcher": {
     "android": {
       "version": "0.1.7",
@@ -185,6 +185,18 @@
       },
       "iv": "FbUbDEAM9/3xF5Ku",
       "data": "0bIZD3+ITfMY/Psmf2XKsjbzdwrPXZsfPzCuzTdh6+FK4Nv4ahQ0Mnr4nKWgAt4RRUErgsHTzyyuIzLkjObn3vwUjfOCljUldkrQEnNFfevcnqwZwEArngjwACobkvnivnQ2vxoQicaFH5AYvBhpQAGM+LbMPAuJ6zjSdtwSLjKovFsS5ppkimgj2G2dlCOPyAoqCzZzo/2A9mlix8RTOLBfJHoXUM4eD/lo0bw/iOTyKk+YjomwLya0LIuYyMgjJ8Q+vzsjSLseqjfJ1VQ54bSmkmOCR+KRS0N8EY7C40fyXtT8sxd7OxokRKCunsnmJk2PMYRnqJ/nJwUjVs1duVGkTFFCdizVl/r7xkDfSVfCF3eu/wpKJ2GJXV+H9vL088zowqtnS2nfCkNaDNpRyvkawvRiFzud8zzGz6LBIfHCUiRa9PSpoGZZrpcLOng2Bpzwkm5OjHZdVWhnwWHqxOMAYTcVHCFn0sQJ65U0umdtyr0pls3cG+38G+kauhmAsbpBfcu2GsQraFrSDMpQ8nLT8lfskhJV6Aknef+BbsUQ0nwWYXfEXlvlIATYMsPLBZPxPYKWvFXH/cCnaZxfFpyQBuul6CaCKj1DjfqrjWhP0DiUtyMoYarRsDOSoMo/eRLNqZg/Q3sWQNyN2weOcF+rNmdqvSOZpqA764fvCS8yF93U2bzbOMyuQRGKEh58UIAqC5SZI5pHI56TIuWWYYAL0aurE4b3N95vWVrJvYCOilxGtddqD/+Ulb4XB2ou4FqrAfxBC6EeHm+DyQ0gkFjSS7NxZjnhkctWpD4S3kLQ6Q51Eja2vH0fWtD53iQikT3nJd4IrXhIQcJF20cEr0Wa/GyXOAVqH0psSZs2DSoibBKBmFdI23CVNVRTo/INSOYELhRgKBOmf91oUl/IUL+JNmPg6r11"
+    },
+    {
+      "id": "pt-9649b8db9b8ba2dd",
+      "salt": "16Rf3gTjWv767WvpgbSVIg==",
+      "platforms": [
+        "win32"
+      ],
+      "teaser": {
+        "name": "swordir"
+      },
+      "iv": "34tsurOsnxCqK/3i",
+      "data": "NGPKwAUvCuX13qLVLDgRDmQbHgQQTZGLuJbK+PvnfYvhFoJUXyV0n8Hn58bQsYn9XSlxiamnh9h0MkLMazRwr32js61rFDJ25SeFpGFGENtN8AXueWPbxFrnCAU/EzuM+RCCBmcNTtz+cw24Kckehwp7aO6N5G4ibc9XyZbg9TRcK6ABfIFv3t3LxegZVvxZ2qsjKMNYPDbVtyotddg/4eIqz9HrLDbK1+5TTlzVqKiHlWDwxJJ0yMIOAwaLIMLnuSu0Ndcqpgbkv72mhfFAO2zNdozssmdA9zAqFxCJ/lseYLJGZOganhbdF0SH5CaJPepW4W90EBQKioh7o4w0UUXbucas3cI3ZX1tvJsmRVU1Sm2+ir/UUKNV8or4Vb8F0+4wOa/lz6GL9F021/u/Alw2n46C7c+E16OBGGKZ3JmTu9iMTo5V9qbHOC9RYu29+gjh0qX5RqHQrfuoCfjrF8ucwp8W1+3zjby7a72tQ737MDawYlCGfI1Xo/WyxNd3A0k+OdeD8oiDSphAyhLqXpJXPd843es/+ku+EoHFgsKwOLM0U43m3liqz11oXYlHXl+F95K2g8x7/ZrgUWUGopMEAYHwNjc7PqFFo3zvC0ZJQAV98OF8jLPKTvG1KaX79Q=="
     }
   ]
 }
