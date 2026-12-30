@@ -137,30 +137,30 @@
       "tagline": "Cops and robbers in a painted open world",
       "description": "Rob, race and drift your way across Sunset Pass, then lose the police before they catch you. Explore in free roam, or play Infection and Jailbreak with bots, in split screen or online with friends. Pick from 14 cars and paint them your way.",
       "accent": "#ff8a2a",
-      "cover": "art/bandits-and-badges.jpg?v=my93n0dp",
-      "icon": "art/bandits-and-badges-icon.png?v=my93n1ut",
+      "cover": "art/bandits-and-badges.jpg?v=myaivhzv",
+      "icon": "art/bandits-and-badges-icon.png?v=myaivjtq",
       "tags": [
         "Racing",
         "Open World",
         "Multiplayer"
       ],
-      "version": "1.0.0",
-      "releaseDate": "2026-12-29",
+      "version": "1.0.1",
+      "releaseDate": "2026-12-30",
       "changelog": [
-        "First release"
+        "Version 1.0.1"
       ],
       "builds": {
         "win32": {
-          "url": "https://github.com/Spectreapple/ivory-archives-catalog/releases/download/bandits-and-badges-v1.0.0/bandits-and-badges-1.0.0-win64.zip",
-          "sha256": "0ee662dd97e65cd6df5f03a3f72cdf4fa64ba3a0bcb2f5c1ea6fb136b081554a",
-          "size": 94503703,
+          "url": "https://github.com/Spectreapple/ivory-archives-catalog/releases/download/bandits-and-badges-v1.0.1/bandits-and-badges-1.0.1-win64.zip",
+          "sha256": "6c5958d0260d72e7580c3b3dae72d440b5cdd5fcbe4905b0207f423460e28b11",
+          "size": 94507913,
           "executable": "Bandits and badges.exe",
-          "manifest": "manifests/bandits-and-badges-1.0.0.json"
+          "manifest": "manifests/bandits-and-badges-1.0.1.json"
         }
       }
     }
   ],
-  "updated": "2026-12-30T16:31:33.365Z",
+  "updated": "2026-12-30T19:23:45.524Z",
   "launcher": {
     "android": {
       "version": "0.1.7",
